@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather Dashboard</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <div class="dashboard">
+        <div class="header">
+            <h1>🌦️ Weather Dashboard</h1>
+        </div>
+
+        <div class="search_bar">
+            <div>
+                <input type="text" id="search" placeholder="enter the city name">
+                <button onclick="searchWeather()">search</button>
+            </div>
+            <div id="error" class="error" style="display:none"></div>
+            <div id="loading" class="loading" style="display:none">loading...</div>
+        </div>
+
+        <div id="Weather">
+            <div id="weather">
+                <div id="weather_report">
+                    <div id="location">-</div>
+                    <div id="date">-</div>
+                </div>
+
+                <div class="current-temperature">
+                    <div id="icon">☁️</div>
+                    <div id="temperature-data">
+                        <div id="temperature">-</div>
+                        <div id="description">-</div>
+                    </div>
+                </div>
+
+                <div class="weather-details">
+                    <div>
+                        <div class="label">Feels like</div>
+                        <div class="value" id="feelsLike">-</div>
+                    </div>
+                    <div>
+                        <div class="label">Humidity</div>
+                        <div class="value" id="humidity">-</div>
+                    </div>
+                    <div>
+                        <div class="label">Wind speed</div>
+                        <div class="value" id="windSpeed">-</div>
+                    </div>
+                    <div>
+                        <div class="label">Pressure</div>
+                        <div class="value" id="pressure">-</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="weather-section">
+                <h3>Hourly forecast</h3>
+                <div id="hourlyForecast"></div>
+            </div>
+
+            <div class="weather-section">
+                <h3>Weekly forecast</h3>
+                <div id="weekly"></div>
+            </div>
+        </div>
+    </div>
+
+    <script src="index.js">
+        
+    </script>
+</body>
+</html>
